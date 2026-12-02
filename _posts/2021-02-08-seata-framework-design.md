@@ -3,7 +3,7 @@ layout: page
 title: Seata分布式事务框架设计
 subtitle: Seata分布式事务框架设计
 date: 2021-02-08 14:51:00
-author: Ravitn
+author: 0xTTEPX
 catalog: true
 category: Seata
 categories:

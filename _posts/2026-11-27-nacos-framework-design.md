@@ -3,7 +3,7 @@ layout: page
 title: Nacos框架设计
 subtitle: Nacos框架设计
 date: 2026-11-27 14:51:00
-author: Ravitn
+author: 0xTTEPX
 catalog: true
 category: Microservices
 categories:
