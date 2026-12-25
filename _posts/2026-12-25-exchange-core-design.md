@@ -9,7 +9,7 @@ category: Cex
 categories:
     - Cex
 tags:
-    - Exchange Core
+    - ExchangeCore
     - Disruptor
 ---
 
